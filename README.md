@@ -2,7 +2,7 @@
 
 Reference checklists for engineers releasing custom PCB data for quotation and fabrication.
 
-Maintained by [ELCIRVO](https://www.elcirvo.com) (Shenzhen ELCIRVO Electronic Technology Co., Ltd.). The notes are written for design and hardware engineers who are preparing high-layer, heavy copper, RF/hybrid, or ceramic boards, and who want the fabrication questions settled before the files go out.
+Maintained by [ELCIRVO](https://www.elcirvo.com) (Shenzhen ELCIRVO Electronic Technology Co., Ltd.). The notes are written for design and hardware engineers who are preparing high-layer, heavy copper, RF/hybrid, rigid-flex, or ceramic boards, and who want the fabrication questions settled before the files go out.
 
 They are checklists, not a substitute for the fabrication drawing. Where a number is given, it is a published capability limit or a widely used process reference. Limits are not simultaneously combinable on every design. Final stackup, tolerances, and lead time are confirmed in a written quotation after engineering review.
 
@@ -13,6 +13,8 @@ They are checklists, not a substitute for the fabrication drawing. Where a numbe
 | [Heavy copper DFM checklist](checklists/heavy-copper-dfm-checklist.md) | Inner copper up to 12 oz, outer copper up to 20 oz: etch compensation, trace and space, thermal relief, resin fill, press-fit, and surface finish |
 | [Rogers / PTFE hybrid DFM checklist](checklists/rogers-ptfe-hybrid-dfm-checklist.md) | RO4350B, RO4003C, or PTFE laminated with FR-4: symmetry, CTE, hole-wall preparation, IPC-6018, and impedance |
 | [Ceramic PCB DFM checklist](checklists/ceramic-pcb-dfm-checklist.md) | Al₂O₃, AlN, and Si₃N₄ substrates with DBC, DPC, or AMB metallization: copper pullback, warpage, and ultrasonic void inspection |
+| [Surface finish selection & DFM checklist](checklists/surface-finish-dfm-checklist.md) | ENIG, ENEPIG, and immersion silver: fine-pitch flatness, RF loss, wire bonding, black pad control, thickness callouts, and storage |
+| [Rigid-flex PCB DFM pre-release checklist](checklists/rigid-flex-dfm-checklist.md) | Prototype and volume stackups, bend radius, bend-zone routing, rigid-to-flex transitions, coverlay, stiffeners, and IPC-6013 |
 | [Gerber / RFQ release checklist](checklists/gerber-rfq-release-checklist.md) | The data package itself: Gerber RS-274X or ODB++, IPC-D-356 netlist, stackup drawing, IPC-A-600 Class 2/3, impedance table, and export documents |
 
 ## Capability reference
