@@ -1,4 +1,4 @@
-# PCB DFM & Stackup Engineering Hub
+# ELCIRVO PCB DFM & Stackup Engineering Hub
 
 Reference checklists for engineers releasing custom PCB data for quotation and fabrication.
 
@@ -24,11 +24,36 @@ Published limits used in these notes are taken from the ELCIRVO capability table
 A few anchors, so the checklists can be read on their own:
 
 - Rigid layer count: 2–10 layers is the typical quoting window; up to 64 layers, reviewed per stackup.
-- Copper weight: inner layers up to 12 oz; outer layers up to 20 oz.
+- Copper weight (rigid FR-4): inner layers up to 12 oz; outer layers up to 20 oz.
 - Controlled impedance: ±10% standard; ±5% at 50 Ω and above, or ±4 Ω below 50 Ω, verified on a TDR coupon.
 - Acceptance: IPC-A-600 / IPC-6012 Class 2, or Class 3 when the purchase order specifies it.
 
 Advanced limits are upper bounds across audited partner production lines. A design that combines several extreme tolerances, a specialty laminate, or an unverified stackup needs a pre-production DFM review.
+
+## ELCIRVO capabilities and engineering guides
+
+Shenzhen ELCIRVO Electronic Technology Co., Ltd. supplies custom PCB solutions to OEMs and EMS providers worldwide, with engineering review in Shenzhen. See [About ELCIRVO](https://www.elcirvo.com/about/) and the full [capability table](https://www.elcirvo.com/capabilities).
+
+| PCB type | Specification reference | Engineering guide |
+|---|---|---|
+| High-layer PCBs | [High-layer PCB capabilities](https://www.elcirvo.com/high-layer-pcb) | [4-layer vs 6-layer PCB stackup guide](https://www.elcirvo.com/insights/4-layer-vs-6-layer-pcb-stackup-guide/) |
+| HDI PCBs | [HDI PCB capabilities](https://www.elcirvo.com/hdi-pcb) | — |
+| Heavy copper PCBs | [Heavy copper PCB capabilities](https://www.elcirvo.com/heavy-copper-pcb) | [Heavy copper PCB DFM guide](https://www.elcirvo.com/insights/ai-server-power-pcb-heavy-copper-dfm/) |
+| High-frequency PCBs | [High-frequency PCB capabilities](https://www.elcirvo.com/high-frequency-pcb) | [Rogers / PTFE and FR-4 hybrid stackup guide](https://www.elcirvo.com/insights/rogers-ptfe-fr4-hybrid-high-frequency-pcb-stackup-dfm/) |
+| Ceramic PCBs | [Ceramic PCB capabilities](https://www.elcirvo.com/ceramic-pcb) | [AlN vs Al₂O₃ ceramic PCB selection guide](https://www.elcirvo.com/insights/aln-vs-al2o3-ceramic-pcb-engineering-selection-guide/) |
+| Rigid-flex PCBs | [Rigid-flex PCB capabilities](https://www.elcirvo.com/rigid-flex-pcb) | [Rigid-flex PCB design and DFM pitfalls](https://www.elcirvo.com/insights/rigid-flex-pcb-design-dfm-pitfalls/) |
+| Flexible PCBs | [Flex PCB capabilities](https://www.elcirvo.com/flex-pcb) | — |
+| Metal-core PCBs | [Metal-core PCB capabilities](https://www.elcirvo.com/metal-core-pcb) | — |
+
+Further guides for releasing files and evaluating quotations:
+
+- [PCB RFQ and DFM checklist](https://www.elcirvo.com/insights/pcb-rfq-dfm-checklist/)
+- [ENIG vs ENEPIG vs immersion silver](https://www.elcirvo.com/insights/enig-vs-enepig-vs-immersion-silver-pcb-finish/)
+- [High-reliability PCB acceptance: FAI, TDR and microsection](https://www.elcirvo.com/insights/high-reliability-pcb-fai-tdr-microsection-acceptance-guide/)
+- [How to compare PCB quotes](https://www.elcirvo.com/insights/how-to-compare-pcb-quotes/)
+- [All ELCIRVO engineering insights](https://www.elcirvo.com/insights/)
+
+Official ELCIRVO profiles: [LinkedIn](https://www.linkedin.com/company/elcirvo/) · [YouTube](https://www.youtube.com/@elcirvopcb)
 
 ## Sending files
 
